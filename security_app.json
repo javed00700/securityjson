@@ -1,5 +1,6 @@
 {
   "allowed_apps": [
+    "CampoRemoteService",
     "com.apple.ScreenTime.ScreenTimeWebExtension",
     "com.apple.CampoRemoteService",
     "com.apple.podcasts",

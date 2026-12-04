@@ -1,4 +1,10 @@
 {
+  "allowed_apps": [
+    "com.apple.ScreenTime.ScreenTimeWebExtension",
+    "com.apple.CampoRemoteService",
+    "com.apple.podcasts",
+    "Podcasts"
+  ],
   "screen_recording_apps": [
     "1001 Record",
     "1Click Screen Recorder",

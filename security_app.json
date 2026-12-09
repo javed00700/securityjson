@@ -3,6 +3,7 @@
     "com.apple.ScreenTime.ScreenTimeWebExtension",
     "com.apple.CampoRemoteService",
     "com.apple.podcasts",
+    "com.apple.airplay.receiver",
     "Podcasts"
   ],
   "screen_recording_apps": [

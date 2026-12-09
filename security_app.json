@@ -4,6 +4,7 @@
     "com.apple.CampoRemoteService",
     "com.apple.podcasts",
     "com.apple.airplay.receiver",
+    "com.apple.MediaRemoteUIService",
     "Podcasts"
   ],
   "screen_recording_apps": [

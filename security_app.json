@@ -5,6 +5,7 @@
     "com.apple.podcasts",
     "com.apple.airplay.receiver",
     "com.apple.MediaRemoteUIService",
+    "Screen Time",
     "Podcasts"
   ],
   "screen_recording_apps": [
